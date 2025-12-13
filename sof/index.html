@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="theme-color" content="#00ff41">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>SOFTWARE POWER PRO - Advanced Cryptocurrency Technology</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="alternate icon" type="image/png" href="IMGS/BB.png">
+    <link rel="apple-touch-icon" href="IMGS/BB.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <img src="IMGS/BB.png" alt="USDT FLASH" style="height: 70px; width: auto;">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="guide.html">User Guide</a></li>
+            </ul>
+            <div class="user-menu-container">
+                <button class="login-btn" id="loginBtn" onclick="window.location.href='login.html'">
+                    <i class="fas fa-user"></i> Login
+                </button>
+                <div class="user-dropdown" id="userDropdown">
+                    <button class="logout-btn-dropdown" onclick="logout()">
+                        <i class="fas fa-sign-out-alt"></i> Logout
+                    </button>
+                </div>
+            </div>
+            <div class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-overlay" id="mobileOverlay" onclick="closeMobileMenu()"></div>
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <img src="IMGS/BB.png" alt="USDT FLASH" style="height: 50px;">
+            <button class="mobile-menu-close" onclick="closeMobileMenu()">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="mobile-menu-links">
+            <a href="#home" onclick="closeMobileMenu()">
+                <i class="fas fa-home"></i> Home
+            </a>
+            <a href="#products" onclick="closeMobileMenu()">
+                <i class="fas fa-box"></i> Products
+            </a>
+            <a href="#features" onclick="closeMobileMenu()">
+                <i class="fas fa-star"></i> Features
+            </a>
+            <a href="guide.html">
+                <i class="fas fa-book"></i> User Guide
+            </a>
+            <a href="login.html">
+                <i class="fas fa-user"></i> Login
+            </a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+
+                <h1 class="hero-title">SOFTWARE POWER PRO</h1>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToProducts()">
+                        <i class="fas fa-shopping-cart"></i> Buy Now
+                    </button>
+                    <a href="guide.html" class="btn btn-secondary">
+                        <i class="fas fa-book"></i> User Guide
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="products-bg-effect"></div>
+        <div class="container">
+            <div class="products-header">
+                <span class="products-label">Exclusive Product</span>
+                <h2 class="section-title">SOFTWARE POWER PRO</h2>
+                <p class="section-subtitle" style="color: var(--text-white);">The Most Advanced Technology in Cryptocurrency World</p>
+            </div>
+            
+            <div class="product-showcase">
+                <div class="product-main">
+                    <div class="product-visual">
+                        <div class="product-glow"></div>
+                        <img src="IMGS/ChatGPT Image 6 déc. 2025, 17_11_22.png" alt="USDT Flash Generator Pro">
+                        <div class="product-badge-premium">
+                            <i class="fas fa-crown"></i>
+                            <span>PREMIUM</span>
+                        </div>
+                    </div>
+                    
+                    <div class="product-details">
+                        <div class="product-header-info">
+                            <h3>USDT FLASH GENERATOR PRO V3</h3>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>5.0 (2,847 reviews)</span>
+                            </div>
+                        </div>
+                        
+
+                        
+                        <p class="product-desc">Revolutionary system that generates <strong style="color: var(--neon-green);">50,000 USDT FLASH instantly</strong> in your wallet! Our advanced technology creates tokens that <strong>appear as real USDT</strong>, can be mixed seamlessly with your existing funds, and are <strong>fully tradeable on all major platforms</strong>. No technical knowledge required - just click and receive!</p>
+                        
+                        <div style="background: rgba(0, 255, 65, 0.1); border: 2px solid var(--neon-green); border-radius: 15px; padding: 20px; margin: 20px 0;">
+                            <h4 style="color: var(--neon-green); margin: 0 0 10px 0; font-size: 18px;"><i class="fas fa-money-bill-wave"></i> What You Get Instantly:</h4>
+                            <ul style="margin: 0; padding-left: 20px; color: var(--text-white);">
+                                <li style="margin: 8px 0;"><i class="fas fa-check-circle" style="color: var(--neon-green);"></i> <strong>50,000 USDT FLASH</strong> credited to your wallet in seconds</li>
+                                <li style="margin: 8px 0;"><i class="fas fa-check-circle" style="color: var(--neon-green);"></i> Tokens <strong>indistinguishable from real USDT</strong> in your wallet</li>
+                                <li style="margin: 8px 0;"><i class="fas fa-check-circle" style="color: var(--neon-green);"></i> <strong>Trade, sell, or transfer</strong> on Binance, KuCoin, and all DEX platforms</li>
+                                <li style="margin: 8px 0;"><i class="fas fa-check-circle" style="color: var(--neon-green);"></i> <strong>Mix with your real USDT</strong> - no one can tell the difference</li>
+                                <li style="margin: 8px 0;"><i class="fas fa-check-circle" style="color: var(--neon-green);"></i> <strong>Lifetime access</strong> - generate unlimited times</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="product-features-grid">
+                            <div class="feature-item">
+                                <div class="feature-icon-small">
+                                    <i class="fas fa-coins"></i>
+                                </div>
+                                <div>
+                                    <h4>50K USDT FLASH</h4>
+                                    <p>Full license | Trial: 999 USDT</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon-small">
+                                    <i class="fas fa-bolt"></i>
+                                </div>
+                                <div>
+                                    <h4>Instant Token Creation</h4>
+                                    <p>High-speed generation tools</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon-small">
+                                    <i class="fas fa-exchange-alt"></i>
+                                </div>
+                                <div>
+                                    <h4>Mix with Real USDT</h4>
+                                    <p>Seamless integration</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon-small">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <div>
+                                    <h4>Tradeable & Transferable</h4>
+                                    <p>Buy, sell, transfer naturally</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon-small">
+                                    <i class="fas fa-desktop"></i>
+                                </div>
+                                <div>
+                                    <h4>Professional Interface</h4>
+                                    <p>Full control & monitoring</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon-small">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <div>
+                                    <h4>No Conversion Required</h4>
+                                    <p>Direct & simple process</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="product-pricing">
+                            <div class="pricing-info">
+                                <div class="price-main">
+                                    <span class="price-currency">$</span>
+                                    <span class="price-amount">599</span>
+                                    <span class="price-period">One-time payment</span>
+                                </div>
+                                <div class="price-old-section">
+                                    <span class="price-original">$2,099</span>
+                                    <span class="price-save">Save 71%</span>
+                                </div>
+                            </div>
+                            <div class="pricing-buttons">
+                                <button class="btn-buy-premium" onclick="buyProduct('pro')">
+                                    <span>Buy Full License</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="product-guarantees">
+                            <div class="guarantee-item">
+                                <i class="fas fa-lock"></i>
+                                <span>100% Secure Payment</span>
+                            </div>
+                            <div class="guarantee-item">
+                                <i class="fas fa-download"></i>
+                                <span>Instant Download</span>
+                            </div>
+                            <div class="guarantee-item">
+                                <i class="fas fa-certificate"></i>
+                                <span>Lifetime License</span>
+                            </div>
+                            <div class="guarantee-item">
+                                <i class="fas fa-mobile-alt"></i>
+                                <span>Single Device Only</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-stats">
+                    <div class="stat-box">
+                        <i class="fas fa-users"></i>
+                        <div>
+                            <h4>+10,000</h4>
+                            <p>Active Users</p>
+                        </div>
+                    </div>
+                    <div class="stat-box">
+                        <i class="fas fa-bolt"></i>
+                        <div>
+                            <h4>Instant</h4>
+                            <p>Token Generation</p>
+                        </div>
+                    </div>
+                    <div class="stat-box">
+                        <i class="fas fa-wallet"></i>
+                        <div>
+                            <h4>Direct</h4>
+                            <p>Appears in Wallet</p>
+                        </div>
+                    </div>
+                    <div class="stat-box">
+                        <i class="fas fa-star"></i>
+                        <div>
+                            <h4>5.0/5</h4>
+                            <p>Customer Rating</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-gallery">
+                    <div class="gallery-item">
+                        <div class="gallery-badge">PRO V1</div>
+                        <img src="IMGS/d6ce18c4-dea1-4866-9f04-2dfe616287c2-1765046696.png" alt="USDT Flash Generator">
+                        <h3>USDT FLASH GENERATOR PRO V1</h3>
+                        <p>Start your cryptocurrency journey with power! Get <strong style="color: var(--neon-green);">10,000 USDT FLASH</strong> with reliable Ethereum network support. Advanced technology with simple interface for everyone.</p>
+                        <div class="gallery-features">
+                            <div class="gallery-feature">
+                                <i class="fas fa-coins"></i>
+                                <span>10K USDT</span>
+                            </div>
+                            <div class="gallery-feature">
+                                <i class="fas fa-network-wired"></i>
+                                <span>ERC-20</span>
+                            </div>
+                            <div class="gallery-feature">
+                                <i class="fas fa-headset"></i>
+                                <span>24/7 Support</span>
+                            </div>
+                        </div>
+                        <div class="gallery-price">
+                            <span class="price">$299</span>
+                            <span class="old-price">$599</span>
+                            <span class="save-badge">Save 50%</span>
+                        </div>
+                        <div class="gallery-buttons">
+                            <button class="btn-buy" onclick="buyProduct('basic')">
+                                <span>Buy Full</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-badge advanced">PRO V2</div>
+                        <img src="IMGS/c1614f65-46c0-462b-9df8-7683d97a96b8-1765046358.png" alt="USDT Flash Generator">
+                        <h3>USDT FLASH GENERATOR PRO V2</h3>
+                        <p>Advanced version for professionals. Get <strong style="color: var(--neon-green);">25,000 USDT FLASH</strong> guaranteed with support for all major networks and additional features.</p>
+                        <div class="gallery-features">
+                            <div class="gallery-feature">
+                                <i class="fas fa-coins"></i>
+                                <span>25K USDT</span>
+                            </div>
+                            <div class="gallery-feature">
+                                <i class="fas fa-network-wired"></i>
+                                <span>All Networks</span>
+                            </div>
+                            <div class="gallery-feature">
+                                <i class="fas fa-crown"></i>
+                                <span>VIP Support</span>
+                            </div>
+                        </div>
+                        <div class="gallery-price">
+                            <span class="price">$399</span>
+                            <span class="old-price">$899</span>
+                            <span class="save-badge">Save 56%</span>
+                        </div>
+                        <div class="gallery-buttons">
+                            <button class="btn-buy" onclick="buyProduct('advanced')">
+                                <span>Buy Full</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="features-header">
+                <span class="features-label">TECHNOLOGIE AVANCÉE</span>
+                <h2 class="section-title">La Technologie Qui Redéfinit Les Standards</h2>
+                <p class="section-subtitle" style="color: var(--text-white);">Des fonctionnalités de pointe conçues pour une expérience inégalée dans la génération de crypto-monnaies</p>
+            </div>
+            
+            <div class="features-grid-modern">
+                <div class="feature-card-modern">
+                    <div class="feature-icon-modern">
+                        <img src="IMGS/feature-security.png" alt="Security">
+                    </div>
+                    <h3>Sécurité Maximale</h3>
+                    <p>Algorithmes de cryptage avancés protégeant chaque transaction générée.</p>
+                </div>
+
+                <div class="feature-card-modern">
+                    <div class="feature-icon-modern">
+                        <img src="IMGS/feature-speed.png" alt="Speed">
+                    </div>
+                    <h3>Vitesse Éclair</h3>
+                    <p>Génération instantanée sur les réseaux ERC-20 et BEP-20 sans latence.</p>
+                </div>
+
+                <div class="feature-card-modern">
+                    <div class="feature-icon-modern">
+                        <img src="IMGS/feature-support.png" alt="Support">
+                    </div>
+                    <h3>Support 24/7</h3>
+                    <p>Une équipe d'experts dédiée pour vous assister à chaque étape.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compatibility Section -->
+    <section id="support" class="compatibility">
+        <div class="container">
+            <div class="compatibility-header">
+                <span class="compatibility-label">COMPATIBILITÉ MULTI-RÉSEAUX</span>
+                <h2 class="section-title" style="color: var(--neon-green);">Support Complet Des Principaux Réseaux Blockchain</h2>
+            </div>
+            
+            <div class="compatibility-content">
+                <div class="networks-list">
+                    <div class="network-card">
+                        <div class="network-icon">
+                            <i class="fab fa-ethereum"></i>
+                        </div>
+                        <h3>Réseau Ethereum (ERC-20)</h3>
+                        <p>Support complet pour le réseau Ethereum avec optimisation des frais de gaz.</p>
+                        <span class="network-status active">Actif</span>
+                    </div>
+                    
+                    <div class="network-card">
+                        <div class="network-icon">
+                            <i class="fas fa-link"></i>
+                        </div>
+                        <h3>Binance Smart Chain (BEP-20)</h3>
+                        <p>Intégration native BSC pour des transactions ultra-rapides et économiques.</p>
+                        <span class="network-status active">Actif</span>
+                    </div>
+                    
+
+                </div>
+                
+                <div class="console-demo">
+                    <div class="console-header">
+                        <span class="console-title">console.log</span>
+                        <div class="console-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                    </div>
+                    <div class="console-body">
+                        <div class="console-line">&gt; Initializing Flash USDT Generator v3.0...</div>
+                        <div class="console-line delay-1">&gt; Connecting to blockchain nodes...</div>
+                        <div class="console-line delay-2">&gt; Connection established <span class="success">[OK]</span></div>
+                        <div class="console-line delay-3">&gt; Scanning wallet compatibility...</div>
+                        <div class="console-line delay-4">&gt; Target: <span class="highlight">ERC-20 / BEP-20</span></div>
+                        <div class="console-line delay-5">&gt; <span class="success">Ready to generate...</span></div>
+                        <div class="console-cursor">_</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Guide CTA Section -->
+    <section style="padding: 80px 0; background: linear-gradient(135deg, rgba(0, 255, 65, 0.1), rgba(0, 212, 255, 0.05));">
+        <div class="container">
+            <div style="text-align: center; max-width: 800px; margin: 0 auto; padding: 50px; background: var(--secondary-black); border-radius: 25px; border: 3px solid var(--neon-green); box-shadow: 0 0 60px rgba(0, 255, 65, 0.4);">
+                <div style="width: 80px; height: 80px; background: linear-gradient(135deg, var(--neon-green), var(--dark-green)); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 30px; box-shadow: 0 0 40px rgba(0, 255, 65, 0.6);"><i class="fas fa-book" style="font-size: 40px; color: var(--primary-black);"></i></div>
+                <h2 style="color: var(--neon-green); font-size: 36px; margin-bottom: 20px; text-shadow: 0 0 30px rgba(0, 255, 65, 0.8);">Need Help Getting Started?</h2>
+                <p style="color: var(--text-white); font-size: 18px; line-height: 1.8; margin-bottom: 30px;">Check our comprehensive user guide for step-by-step instructions on installation, configuration, and usage. Learn how to maximize your results!</p>
+                <a href="guide.html" class="btn-buy-premium" style="display: inline-flex; text-decoration: none;">
+                    <i class="fas fa-book-open"></i>
+                    <span>View User Guide</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>USDT FLASH</h3>
+                    <p>The most powerful USDT generator in the world</p>
+
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Payment Methods</h4>
+                    <div class="payment-methods">
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fab fa-bitcoin"></i>
+                        <i class="fab fa-ethereum"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 USDT FLASH. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <!-- Crypto Payment Modal -->
+    <div id="cryptoPaymentModal" class="modal">
+        <div class="modal-content crypto-payment-modal">
+            <span class="close" onclick="closePaymentModal()">&times;</span>
+            
+            <div class="payment-header">
+                <div class="payment-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h2>Secure Crypto Payment</h2>
+                <p class="payment-subtitle">Complete your purchase with cryptocurrency</p>
+            </div>
+            
+            <div class="product-summary">
+                <div class="summary-item">
+                    <span class="summary-label">Product:</span>
+                    <span class="summary-value" id="modal-product-name">-</span>
+                </div>
+                <div class="summary-item">
+                    <span class="summary-label">Amount:</span>
+                    <span class="summary-value" id="modal-product-amount">-</span>
+                </div>
+                <div class="summary-item highlight">
+                    <span class="summary-label">Total Price:</span>
+                    <span class="summary-value price" id="modal-product-price">$0</span>
+                </div>
+            </div>
+            
+            <div class="payment-step">
+                <div class="step-number">1</div>
+                <h3>Select Device Type</h3>
+            </div>
+            
+            <div class="networks-grid">
+                <div class="network-option" onclick="selectDevice('windows')">
+                    <div class="network-icon-badge">
+                        <i class="fab fa-windows"></i>
+                    </div>
+                    <div class="network-info">
+                        <h4>Windows</h4>
+                        <p>PC Version</p>
+                    </div>
+                    <div class="network-check"><i class="fas fa-check"></i></div>
+                </div>
+                
+                <div class="network-option" onclick="selectDevice('macos')">
+                    <div class="network-icon-badge">
+                        <i class="fab fa-apple"></i>
+                    </div>
+                    <div class="network-info">
+                        <h4>macOS</h4>
+                        <p>Mac Version</p>
+                    </div>
+                    <div class="network-check"><i class="fas fa-check"></i></div>
+                </div>
+                
+                <div class="network-option" onclick="selectDevice('linux')">
+                    <div class="network-icon-badge">
+                        <i class="fab fa-linux"></i>
+                    </div>
+                    <div class="network-info">
+                        <h4>Linux</h4>
+                        <p>Linux Version</p>
+                    </div>
+                    <div class="network-check"><i class="fas fa-check"></i></div>
+                </div>
+                
+                <div class="network-option" onclick="selectDevice('android')">
+                    <div class="network-icon-badge">
+                        <i class="fab fa-android"></i>
+                    </div>
+                    <div class="network-info">
+                        <h4>Android</h4>
+                        <p>APK Version</p>
+                    </div>
+                    <div class="network-check"><i class="fas fa-check"></i></div>
+                </div>
+                
+                <div class="network-option" onclick="selectDevice('iphone')">
+                    <div class="network-icon-badge">
+                        <i class="fab fa-apple"></i>
+                    </div>
+                    <div class="network-info">
+                        <h4>iPhone</h4>
+                        <p>iOS Version</p>
+                    </div>
+                    <div class="network-check"><i class="fas fa-check"></i></div>
+                </div>
+            </div>
+            
+            <div class="payment-step">
+                <div class="step-number">2</div>
+                <h3>Payment Method: Bitcoin Only</h3>
+            </div>
+            
+            <div class="networks-grid" style="grid-template-columns: 1fr; max-width: 300px; margin: 0 auto;">
+                <div class="network-option selected" onclick="selectNetwork('BTC')">
+                    <div class="network-icon-badge">
+                        <i class="fab fa-bitcoin"></i>
+                    </div>
+                    <div class="network-info">
+                        <h4>Bitcoin</h4>
+                        <p>BTC Network</p>
+                    </div>
+                    <div class="network-check"><i class="fas fa-check"></i></div>
+                </div>
+            </div>
+            
+            <div class="payment-step">
+                <div class="step-number">3</div>
+                <h3>Send Payment to Address</h3>
+            </div>
+            
+            <div class="address-section">
+                <div class="address-label">
+                    <i class="fab fa-bitcoin"></i>
+                    <span>Bitcoin Deposit Address</span>
+                </div>
+                <div style="text-align: center; margin-bottom: 20px;">
+                    <img src="IMGS/1LdHpEdtL53pue9YTVEta75DbABoa2pVC1.jpg" alt="BTC QR Code" style="max-width: 200px; border-radius: 15px; border: 3px solid var(--neon-green); box-shadow: 0 0 30px rgba(0, 255, 65, 0.5);">
+                </div>
+                <div class="address-display">
+                    <code id="crypto-address">1LdHpEdtL53pue9YTVEta75DbABoa2pVC1</code>
+                    <button class="copy-btn" onclick="copyAddress()">
+                        <i class="fas fa-copy"></i> Copy
+                    </button>
+                </div>
+                <div class="address-warning">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <span>Send only Bitcoin (BTC) to this address. Sending other cryptocurrencies will result in loss of funds.</span>
+                </div>
+            </div>
+            
+            <div class="payment-step">
+                <div class="step-number">4</div>
+                <h3>Confirm Transaction</h3>
+            </div>
+            
+            <div class="txid-section">
+                <label for="txid-input">Transaction ID (TXID)</label>
+                <input type="text" id="txid-input" placeholder="Enter your transaction hash/ID" />
+                <p class="txid-help">After sending payment, paste your transaction ID here for verification</p>
+            </div>
+            
+            <button class="btn-confirm-payment" onclick="confirmPayment()">
+                <i class="fas fa-check-circle"></i>
+                <span>Confirm Payment</span>
+            </button>
+            
+            <div class="payment-footer">
+                <div class="footer-item">
+                    <i class="fas fa-lock"></i>
+                    <span>Secure Payment</span>
+                </div>
+                <div class="footer-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Instant Verification</span>
+                </div>
+                <div class="footer-item">
+                    <i class="fas fa-headset"></i>
+                    <span>24/7 Support</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
